@@ -6,6 +6,7 @@ let button = document.querySelector("button");
 
 button.addEventListener("click", () => {
     let title = prompt("ENTER THE BOOK TITLE");    
+    if(title == "") return;
     let author = prompt("ENTER THE NAME OF AUTHOR");
     let pages = parseInt(prompt("ENTER THE NUMBER OF PAGES")) || 0;
     let readInput = prompt("HAVE YOU READ THIS BOOK? (yes/no)");
